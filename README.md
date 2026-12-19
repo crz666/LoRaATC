@@ -1,0 +1,1 @@
+The LoRaATC method quantifies channel variations, enabling end nodes to adjust transmission parameters based on channel correlation to dynamically adapt to channel changes, thereby maximizing transmission throughput.
